@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "Hash": "FSqahj6FskVYf8l2RH+H27LPnwvzjr6Z/2xxaSHdefw=",
+  "Source": "Lab1Inmind",
+  "BasePath": "_content/Lab1Inmind",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Lab1Inmind\\wwwroot",
+      "Source": "Lab1Inmind",
+      "ContentRoot": "C:\\Users\\Lenovo\\InMindAcademy\\Lab1Inmind\\Lab1Inmind\\wwwroot\\",
+      "BasePath": "_content/Lab1Inmind",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Lenovo\\InMindAcademy\\Lab1Inmind\\Lab1Inmind\\wwwroot\\uploads\\30af4736-7313-48ac-a421-076b5cf93d40.webp",
+      "SourceId": "Lab1Inmind",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Lenovo\\InMindAcademy\\Lab1Inmind\\Lab1Inmind\\wwwroot\\",
+      "BasePath": "_content/Lab1Inmind",
+      "RelativePath": "uploads/30af4736-7313-48ac-a421-076b5cf93d40#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "flvf5r5nw9",
+      "Integrity": "TTGeRKZepi2czPn8dAKQXTT1xGrWMf8qEyRhai9j0/E=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\30af4736-7313-48ac-a421-076b5cf93d40.webp"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "uploads/30af4736-7313-48ac-a421-076b5cf93d40.flvf5r5nw9.webp",
+      "AssetFile": "C:\\Users\\Lenovo\\InMindAcademy\\Lab1Inmind\\Lab1Inmind\\wwwroot\\uploads\\30af4736-7313-48ac-a421-076b5cf93d40.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "26338"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TTGeRKZepi2czPn8dAKQXTT1xGrWMf8qEyRhai9j0/E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 01 Jul 2025 19:02:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "flvf5r5nw9"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/30af4736-7313-48ac-a421-076b5cf93d40.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-TTGeRKZepi2czPn8dAKQXTT1xGrWMf8qEyRhai9j0/E="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/30af4736-7313-48ac-a421-076b5cf93d40.webp",
+      "AssetFile": "C:\\Users\\Lenovo\\InMindAcademy\\Lab1Inmind\\Lab1Inmind\\wwwroot\\uploads\\30af4736-7313-48ac-a421-076b5cf93d40.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "26338"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"TTGeRKZepi2czPn8dAKQXTT1xGrWMf8qEyRhai9j0/E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 01 Jul 2025 19:02:54 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-TTGeRKZepi2czPn8dAKQXTT1xGrWMf8qEyRhai9j0/E="
+        }
+      ]
+    }
+  ]
+}
