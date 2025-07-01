@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Lenovo\\InMindAcademy\\Lab1Inmind\\Lab1Inmind\\wwwroot\\uploads\\30af4736-7313-48ac-a421-076b5cf93d40.webp",
+      "PackagePath": "staticwebassets\\uploads\\30af4736-7313-48ac-a421-076b5cf93d40.webp"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Lab1Inmind.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Lab1Inmind.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.Lab1Inmind.props",
+      "PackagePath": "build\\Lab1Inmind.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.Lab1Inmind.props",
+      "PackagePath": "buildMultiTargeting\\Lab1Inmind.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.Lab1Inmind.props",
+      "PackagePath": "buildTransitive\\Lab1Inmind.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
