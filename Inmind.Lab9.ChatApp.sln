@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Src", "Src", "{5073B2F8-A4F6-4513-A1AE-E253DF6C1C28}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ChatServiceA", "ChatServiceA", "{5B61B2BB-569D-4E96-A45C-93E508121324}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ChatServiceB", "ChatServiceB", "{C3EA8553-B5AD-42C6-A95F-99DDA28934ED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inmind.Lab9.ChatApp.CLI", "Inmind.Lab9.ChatApp.CLI\Inmind.Lab9.ChatApp.CLI.csproj", "{1BEA6D21-B23B-42EB-A80F-6DEEADCDBE5E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inmind.Lab9.ChatApp.CLI2", "Inmind.Lab9.ChatApp.CLI2\Inmind.Lab9.ChatApp.CLI2.csproj", "{A4B30786-80C6-47EA-A44E-E3791CD576D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5B61B2BB-569D-4E96-A45C-93E508121324} = {5073B2F8-A4F6-4513-A1AE-E253DF6C1C28}
+		{C3EA8553-B5AD-42C6-A95F-99DDA28934ED} = {5073B2F8-A4F6-4513-A1AE-E253DF6C1C28}
+		{1BEA6D21-B23B-42EB-A80F-6DEEADCDBE5E} = {5B61B2BB-569D-4E96-A45C-93E508121324}
+		{A4B30786-80C6-47EA-A44E-E3791CD576D3} = {C3EA8553-B5AD-42C6-A95F-99DDA28934ED}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1BEA6D21-B23B-42EB-A80F-6DEEADCDBE5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BEA6D21-B23B-42EB-A80F-6DEEADCDBE5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BEA6D21-B23B-42EB-A80F-6DEEADCDBE5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BEA6D21-B23B-42EB-A80F-6DEEADCDBE5E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A4B30786-80C6-47EA-A44E-E3791CD576D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A4B30786-80C6-47EA-A44E-E3791CD576D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A4B30786-80C6-47EA-A44E-E3791CD576D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A4B30786-80C6-47EA-A44E-E3791CD576D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

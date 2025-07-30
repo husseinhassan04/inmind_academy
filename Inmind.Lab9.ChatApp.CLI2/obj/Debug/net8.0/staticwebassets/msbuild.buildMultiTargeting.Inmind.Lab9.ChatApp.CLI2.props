@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Inmind.Lab9.ChatApp.CLI2.props" />
+</Project>
