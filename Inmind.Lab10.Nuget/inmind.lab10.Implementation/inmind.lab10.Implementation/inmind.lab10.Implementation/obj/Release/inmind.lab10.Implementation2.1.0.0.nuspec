@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>inmind.lab10.Implementation2</id>
+    <version>1.0.0</version>
+    <authors>Hussein Hassan</authors>
+    <description>modified</description>
+    <repository type="git" commit="cc0a7da8d9a4502a173b88100e7ee37a0c460ef3" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="Hussein.Lab10.Texts" version="1.0.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\Lenovo\InMindAcademy\Inmind.Lab10.Nuget\inmind.lab10.Implementation\inmind.lab10.Implementation\inmind.lab10.Implementation\bin\Release\net8.0\inmind.lab10.Implementation.dll" target="lib\net8.0\inmind.lab10.Implementation.dll" />
+  </files>
+</package>

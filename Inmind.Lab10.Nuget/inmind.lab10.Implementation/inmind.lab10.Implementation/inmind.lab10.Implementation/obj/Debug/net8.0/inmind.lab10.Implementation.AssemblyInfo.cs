@@ -10,10 +10,11 @@
 using System;
 using System.Reflection;
 
-[assembly: System.Reflection.AssemblyCompanyAttribute("inmind.lab10.Implementation")]
+[assembly: System.Reflection.AssemblyCompanyAttribute("The hassanz")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
+[assembly: System.Reflection.AssemblyDescriptionAttribute("modified ")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b5290e4e8dbd696d0e4e0a4b3d79af34da0f13d1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cc0a7da8d9a4502a173b88100e7ee37a0c460ef3")]
 [assembly: System.Reflection.AssemblyProductAttribute("inmind.lab10.Implementation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("inmind.lab10.Implementation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

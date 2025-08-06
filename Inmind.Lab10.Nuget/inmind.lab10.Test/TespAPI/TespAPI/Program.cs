@@ -8,31 +8,35 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
+//publishes the implementation as version 1.0.1 but it didn't show in rider, so i had to republish it under the name inmind.lab10.implementation2
+builder.Services.AddScoped<ITextFormatter,TextFormatter>();
+builder.Services.AddScoped<ITextStatistics,TextStatistics>();
+builder.Services.AddScoped<ITextInput,TextInput>();
 
-builder.Services.AddScoped<ITextFormatter,ITextFormatter>();
-
-ITextFormatter textFormatter = new TextFormatter();
-
-Console.WriteLine(textFormatter.ToCamelCase(" hi hi hi"));
-Console.WriteLine(textFormatter.ToPascalCase(" hi hi hi"));
-Console.WriteLine(textFormatter.ToSnakeCase(" hi hi hi"));
-Console.WriteLine(textFormatter.ToKebabCase(" hi hi hi"));
-
-ITextStatistics textStatistics = new TextStatistics();
-
-Console.WriteLine(textStatistics.CountWordsAsync("hi hi hi"));
-Console.WriteLine(textStatistics.CountCharactersAsync("hi hi hi"));
-Console.WriteLine(textStatistics.LeastCommonWordAsync("hi hi hi bye"));
-Console.WriteLine(textStatistics.MostCommonWordAsync("hi hi bye"));
-
-ITextInput textInput = new TextInput();
-// Console.WriteLine(textInput.LoadFromUrlAsync("https://www.merriam-webster.com/dictionary/anything"));
-// Console.WriteLine(textInput.LoadFromFileAsync("C:\\Users\\Lenovo\\Desktop\\CCE\\InMind.ai\\Session3\\Session3\\dbfirst.txt"));
 
 
 
 
 var app = builder.Build();
+using var scope = app.Services.CreateScope();
+var services = scope.ServiceProvider;
+var formatter = services.GetRequiredService<ITextFormatter>();
+var statistics = services.GetRequiredService<ITextStatistics>();
+var input = services.GetRequiredService<ITextInput>();
+
+// Use the services
+Console.WriteLine(formatter.ToCamelCase(" hi hi hi"));
+Console.WriteLine(formatter.ToPascalCase(" hi hi hi"));
+Console.WriteLine(formatter.ToSnakeCase(" hi hi hi"));
+Console.WriteLine(formatter.ToKebabCase(" hi hi hi"));
+
+Console.WriteLine(statistics.CountWordsAsync("hi hi hi"));
+Console.WriteLine(statistics.CountCharactersAsync("hi hi hi"));
+Console.WriteLine(statistics.LeastCommonWordAsync("hi hi hi bye"));
+Console.WriteLine(statistics.MostCommonWordAsync("hi hi bye"));
+
+Console.WriteLine(await input.LoadFromUrlAsync("https://www.merriam-webster.com/dictionary/anything"));
+Console.WriteLine(await input.LoadFromFileAsync("C:\\Users\\Lenovo\\Desktop\\CCE\\InMind.ai\\Session3\\Session3\\dbfirst.txt"));
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())

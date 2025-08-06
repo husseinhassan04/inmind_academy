@@ -4,6 +4,11 @@
         <TargetFramework>net8.0</TargetFramework>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
+        <PackageId>inmind.lab10.Implementation2</PackageId>
+        <Authors>Hussein Hassan</Authors>
+        <Description>modified </Description>
+        <Version>1.0.0</Version>
+        <Company>The hassanz</Company>
     </PropertyGroup>
 
     <ItemGroup>

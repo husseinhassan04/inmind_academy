@@ -17,7 +17,7 @@ public class TextFormatter : ITextFormatter
             .Where(w => !string.IsNullOrWhiteSpace(w))
             .Select(w => char.ToUpper(w[0]) + w.Substring(1).ToLower()));
         
-        result = result.Substring(0, 1).ToUpper() + result.Substring(1);
+        result = result.Substring(0, 1).ToLower() + result.Substring(1);
         return result;
     }
 
