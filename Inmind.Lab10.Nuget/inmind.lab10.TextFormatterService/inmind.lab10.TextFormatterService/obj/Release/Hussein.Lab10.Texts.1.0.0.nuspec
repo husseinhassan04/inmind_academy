@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>Hussein.Lab10.Texts</id>
+    <version>1.0.0</version>
+    <authors>Hussein Hassan</authors>
+    <description>work with strings</description>
+    <repository type="git" commit="b5290e4e8dbd696d0e4e0a4b3d79af34da0f13d1" />
+    <dependencies>
+      <group targetFramework="net8.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\Lenovo\InMindAcademy\Inmind.Lab10.Nuget\inmind.lab10.TextFormatterService\inmind.lab10.TextFormatterService\bin\Release\net8.0\inmind.lab10.TextFormatterService.dll" target="lib\net8.0\inmind.lab10.TextFormatterService.dll" />
+  </files>
+</package>

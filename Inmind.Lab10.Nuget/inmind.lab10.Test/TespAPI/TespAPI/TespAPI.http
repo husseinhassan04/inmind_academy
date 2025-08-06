@@ -1,0 +1,6 @@
+@TespAPI_HostAddress = http://localhost:5209
+
+GET {{TespAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

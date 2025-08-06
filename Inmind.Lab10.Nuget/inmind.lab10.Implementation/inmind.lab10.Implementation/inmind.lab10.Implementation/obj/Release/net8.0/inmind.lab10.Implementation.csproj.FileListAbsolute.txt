@@ -1,0 +1,13 @@
+C:\Users\Lenovo\InMindAcademy\Inmind.Lab10.Nuget\inmind.lab10.Implementation\inmind.lab10.Implementation\inmind.lab10.Implementation\bin\Release\net8.0\inmind.lab10.Implementation.deps.json
+C:\Users\Lenovo\InMindAcademy\Inmind.Lab10.Nuget\inmind.lab10.Implementation\inmind.lab10.Implementation\inmind.lab10.Implementation\bin\Release\net8.0\inmind.lab10.Implementation.dll
+C:\Users\Lenovo\InMindAcademy\Inmind.Lab10.Nuget\inmind.lab10.Implementation\inmind.lab10.Implementation\inmind.lab10.Implementation\bin\Release\net8.0\inmind.lab10.Implementation.pdb
+C:\Users\Lenovo\InMindAcademy\Inmind.Lab10.Nuget\inmind.lab10.Implementation\inmind.lab10.Implementation\inmind.lab10.Implementation\obj\Release\net8.0\inmind.lab10.Implementation.csproj.AssemblyReference.cache
+C:\Users\Lenovo\InMindAcademy\Inmind.Lab10.Nuget\inmind.lab10.Implementation\inmind.lab10.Implementation\inmind.lab10.Implementation\obj\Release\net8.0\inmind.lab10.Implementation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\InMindAcademy\Inmind.Lab10.Nuget\inmind.lab10.Implementation\inmind.lab10.Implementation\inmind.lab10.Implementation\obj\Release\net8.0\inmind.lab10.Implementation.AssemblyInfoInputs.cache
+C:\Users\Lenovo\InMindAcademy\Inmind.Lab10.Nuget\inmind.lab10.Implementation\inmind.lab10.Implementation\inmind.lab10.Implementation\obj\Release\net8.0\inmind.lab10.Implementation.AssemblyInfo.cs
+C:\Users\Lenovo\InMindAcademy\Inmind.Lab10.Nuget\inmind.lab10.Implementation\inmind.lab10.Implementation\inmind.lab10.Implementation\obj\Release\net8.0\inmind.lab10.Implementation.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\InMindAcademy\Inmind.Lab10.Nuget\inmind.lab10.Implementation\inmind.lab10.Implementation\inmind.lab10.Implementation\obj\Release\net8.0\inmind.lab10.Implementation.sourcelink.json
+C:\Users\Lenovo\InMindAcademy\Inmind.Lab10.Nuget\inmind.lab10.Implementation\inmind.lab10.Implementation\inmind.lab10.Implementation\obj\Release\net8.0\inmind.lab10.Implementation.dll
+C:\Users\Lenovo\InMindAcademy\Inmind.Lab10.Nuget\inmind.lab10.Implementation\inmind.lab10.Implementation\inmind.lab10.Implementation\obj\Release\net8.0\refint\inmind.lab10.Implementation.dll
+C:\Users\Lenovo\InMindAcademy\Inmind.Lab10.Nuget\inmind.lab10.Implementation\inmind.lab10.Implementation\inmind.lab10.Implementation\obj\Release\net8.0\inmind.lab10.Implementation.pdb
+C:\Users\Lenovo\InMindAcademy\Inmind.Lab10.Nuget\inmind.lab10.Implementation\inmind.lab10.Implementation\inmind.lab10.Implementation\obj\Release\net8.0\ref\inmind.lab10.Implementation.dll
